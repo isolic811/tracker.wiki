@@ -4,7 +4,7 @@
 
 # IMPLEMENTED FEATURES
 
-1. app tracks next features:
+1. app tracking features:
 * IP address
 * views of page by user
 * browser
@@ -12,3 +12,6 @@
 * location
 * timeSpentOnPage
  
+2. login system with csrf token
+3. admin area where you can see gathered information about users
+
